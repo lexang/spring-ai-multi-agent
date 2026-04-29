@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: multi-agent-service
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY:}
+      base-url: ${OPENAI_BASE_URL:https://api.openai.com}
+      chat:
+        options:
+          model: ${OPENAI_CHAT_MODEL:gpt-4o-mini}
+          temperature: 0.3
+          max-tokens: 4096
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
